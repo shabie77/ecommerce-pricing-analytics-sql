@@ -39,6 +39,6 @@ An operational data analytics project evaluating merchant pricing strategies, ca
 
 ## 📂 Repository Contents
 
-* `scripts/ecommerce_analysis_queries.sql`: Complete set of 12 commented analytical queries organized across 3 operational tiers.
-* `docs/ECommerce_Operational_Analysis_Report.pdf`: Comprehensive project report with schema definitions, query objectives, and execution outputs.
-* `data/mysql_transactions_sample.csv`: Sample dataset illustrating the underlying transactional schema.
+* `scripts/MYSQL_project1_queries.sql`: Complete set of 12 commented analytical queries organized across 3 operational tiers.
+* `docs/MYSQL_Project_ecommerce_transaction_.pdf`: Comprehensive project report with schema definitions, query objectives, and execution outputs.
+* `data/mysql_transactions.csv`: Sample dataset illustrating the underlying transactional schema.
