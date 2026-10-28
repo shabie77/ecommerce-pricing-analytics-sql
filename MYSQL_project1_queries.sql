@@ -148,20 +148,3 @@ FROM mysql_project_transactions
 GROUP BY shipping
 ORDER BY total_orders DESC
 LIMIT 10;
-
-WITH good_products as (
-     SELECT merchant,
-            ROUND(SUM(price),2) AS total_price,
-            ROUND(AVG(price),2) AS average_price
-     FROM mysql_project_transactions
-     WHERE availability is not null
-     GROUP BY merchant)
- select merchant , total_price,
-        average_price
- FROM good_products
- ORDER BY average_price DESC
- LIMIT 10;
- 
-        
-            
-       
