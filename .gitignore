@@ -1,0 +1,23 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets & local env
+.env
+.env.*
+!.env.example
+
+# Temporary Office / OS clutter
+~$*.xlsx
+*.tmp
+*.bak
+*.lnk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node
+node_modules/
